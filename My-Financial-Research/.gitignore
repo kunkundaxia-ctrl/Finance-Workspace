@@ -1,0 +1,17 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Editor / OS / temporary files
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+
+# Credentials and local-only data
+.env
+.env.*
+*.pem
+private-data/
