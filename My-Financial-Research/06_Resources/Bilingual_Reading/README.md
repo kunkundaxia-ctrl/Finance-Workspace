@@ -14,3 +14,4 @@
 | 周/天 | 主题 | 原文来源 |
 |---|---|---|
 | [Week_01/Day001](Week_01/Day001_Bilingual_Reading.md) | 什么是金融、金融市场、一级/二级市场、如何阅读 10-K | OpenStax *Principles of Finance* 1.1、1.5；SEC *How to Read a 10-K* |
+| [Week_01/Day002](Week_01/Day002_Bilingual_Reading.md) | 股票、股价、市值、公司制企业 | Investor.gov *Stocks*、*Market Capitalization*；OpenStax *Principles of Finance* 2.1（corporation 段落） |
