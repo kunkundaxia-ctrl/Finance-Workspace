@@ -4,11 +4,13 @@
 > 研究问题：企业为什么融资？买股票的钱一定进入公司吗？
 >
 > **怎么读这份文件**
+>
 > 1. 先只读中文，5 分钟建立框架；
 > 2. 再读英文原文，重点看加粗的专业术语，不必逐词查字典；
 > 3. 读完每一部分，试着用中文复述一遍——能复述，才算完成 Week_01.md 里说的阅读任务。
 >
 > **来源与许可**
+>
 > - OpenStax, *Principles of Finance*, 1.1 What Is Finance? / 1.5 Markets and Participants（CC BY 4.0，可翻译、改编，保留出处）
 >   - https://openstax.org/books/principles-finance/pages/1-1-what-is-finance
 >   - https://openstax.org/books/principles-finance/pages/1-5-markets-and-participants
@@ -24,11 +26,13 @@
 ## Learning Outcomes 学习目标
 
 > By the end of this section, you will be able to:
+>
 > - Describe the main areas in finance.
 > - Explain the importance of studying finance.
 > - Discuss the concepts of risk and return.
 
 读完本节，你应该能：
+
 - 说出金融的主要领域；
 - 解释为什么要学金融；
 - 讨论风险（risk）与回报（return）这两个概念。
@@ -57,9 +61,9 @@
 
 在公司金融中，管理者关注三个大的方面：
 
-> **1. Working capital management (WCM)** is the study and management of short-term assets and liabilities. The chief financial officer (CFO) and the finance team are responsible for establishing company policy for how to manage WCM. The finance department determines credit policy, establishes minimum criteria for the extension of credit to clients, terms of lending, when to extend, and when to take advantage of short-term creditor financing. The accounting department basically implements the finance department's policies.
+> **1. Working capital management (WCM)** is the study and management of **short-term assets** and liabilities. The chief financial officer (CFO) and the finance team are responsible for establishing company policy for how to manage WCM. The finance department determines credit policy, establishes minimum **[criteria]()** for the extension of credit to clients, terms of lending, when to extend, and when to take advantage of short-term creditor financing. The accounting department basically implements the finance department's policies.
 
-**1. 营运资本管理（working capital management, WCM）**是对短期资产与短期负债的研究与管理。首席财务官（CFO）和财务团队负责制定管理营运资本的公司政策。财务部门决定信用政策，确立向客户提供赊销的最低标准、放贷条款、何时放贷，以及何时利用短期债权人融资。会计部门基本上是执行财务部门制定的政策。
+**1. 营运资本管理（working capital management, WCM）**是对短期资产与短期负债的研究与管理。首席财务官（CFO）和财务团队负责制定管理营运资本的公司政策。**财务部门**决定信用政策，确立向客户提供赊销的最低标准、放贷条款、何时放贷，以及何时利用短期债权人融资。**会计部门**基本上是执行财务部门制定的政策。
 
 > **2. Capital budgeting** is the process of determining which long-term or fixed assets to acquire in an effort to maximize shareholder value. Capital budgeting decisions add the greatest value to a firm. As such, capital budgeting is thought to be one of the most important financial functions within a firm. The capital budgeting process consists of estimating the value of potential investments by forecasting the size, timing, and risk of cash flows associated with the investments.
 
@@ -87,7 +91,7 @@
 
 ### 2.3 Financial Markets and Institutions 金融市场与金融机构
 
-> Financial markets and institutions are the firms and regulatory agencies that oversee our financial system. There is overlap in this area with investments and business finance, as the firms involved are profit seeking and need good financial management. They also are commonly the firms that facilitate investment practices in our economy. A financial institution regulated by a federal or state agency will likely handle an individual investment such as the purchase of a stock or mutual fund.
+> Financial markets and institutions are the firms and **regulatory** agencies that oversee our financial system. There is overlap in this area with investments and business finance, as the firms involved are profit seeking and need good financial management. They also are commonly the firms that facilitate investment practices in our economy. A financial institution regulated by a federal or state agency will likely handle an individual investment such as the purchase of a stock or mutual fund.
 
 金融市场与金融机构，是监管我们金融体系的公司与监管机构。这个领域与投资、公司金融有重叠，因为其中的公司同样追求利润、同样需要良好的财务管理；它们也通常是为我们经济中的投资活动提供便利的公司。一家受联邦或州机构监管的金融机构，很可能会经手个人投资，例如购买一只股票或一只共同基金。
 
@@ -137,11 +141,11 @@
 
 金融告诉我们，风险增加，**预期回报（expected return）**也会增加。对历史金融市场的研究表明，这一关系总体成立，风险更高的投资长期来看提供了更高的回报。当然，这并非在所有时间和所有条件下都成立；否则，风险又在哪里呢？
 
-> At its most basic level, **risk is uncertainty**. The study of finance attempts to quantify risk in a way that helps individuals and organizations assess an appropriate trade-off for risk… A better understanding of finance makes these types of decisions easier and can provide you, as the decision maker, with statistics instead of just intuition.
+> At its most basic level, **risk is uncertainty**. The study of finance attempts to **quantify** risk in a way that helps individuals and organizations assess an appropriate **trade-off for risk**… A better understanding of finance makes these types of decisions easier and can provide you, as the decision maker, with statistics instead of just **intuition.**
 
 在最基本的层面上，**风险就是不确定性（risk is uncertainty）**。金融学试图把风险量化，帮助个人和组织评估合适的风险权衡……更好地理解金融，会让这类决策更容易，并为你——决策者——提供统计数据，而不只是凭直觉。
 
-> **Return** is compensation for making an investment and waiting for the benefit. Return could be the interest earned on an investment in a bond or the dividend from the purchase of stock… Individuals tend to be **risk averse**. This means that for investors to take greater risks, they must have the expectation of greater returns. Investors would not be satisfied if the average return on stocks and bonds were the same as that for a risk-free savings account. Stocks and bonds have greater risk than a savings account, and that means investors expect a greater average return.
+> **Return** is compensation for making an investment and waiting for the benefit. Return could be the interest earned on an investment in a bond or the dividend from the purchase of stock… Individuals tend to be **risk averse**. This means that for investors to **take greater risks**, they must have the expectation of greater returns. Investors would not be satisfied if the average return on stocks and bonds were the same as that for a risk-free savings account. Stocks and bonds have greater risk than a savings account, and that means investors expect a greater average return.
 
 **回报（return）**是对进行投资并等待收益的补偿。回报可以是投资债券赚到的利息，也可以是购买股票得到的股利……人通常是**风险厌恶的（risk averse）**。这意味着，要让投资者承担更大的风险，他们必须预期获得更大的回报。如果股票和债券的平均回报与无风险储蓄账户相同，投资者是不会满意的。股票和债券的风险比储蓄账户大，这意味着投资者预期获得更高的平均回报。
 
@@ -172,16 +176,18 @@
 ## Learning Outcomes 学习目标
 
 > By the end of this section, you will be able to:
+>
 > - Identify primary and secondary markets.
 > - Identify key market players.
 
 读完本节，你应该能：
+
 - 辨认一级市场与二级市场；
 - 辨认市场的主要参与者。
 
 ## Primary and Secondary Markets 一级市场与二级市场
 
-> Simply put, the **primary market** is the market for "new" securities, and the **secondary market** is the market for "used" securities. Think of the primary market as equivalent to the sale of new cars and the secondary market as equivalent to the sale of used cars. In practice, many market locales trade both new and used securities. For example, the stock markets trade equity securities daily, and most of the trading takes place among individual and institutional investors who own shares in publicly traded companies. Trading a share of Amazon, Facebook, or Nike stock has little impact and **no direct cash flow to the underlying firm**. However, the information provided by such transactions is valuable, as it is a costly and public real-time statement by investors of their perceptions of firm's value and a reflection of satisfaction and expectations.
+> Simply put, the **primary market** is the market for "new" **securities**, and the **secondary market** is the market for "used" securities. Think of the primary market as equivalent to the sale of new cars and the secondary market as equivalent to the sale of used cars. In practice, many market locales trade both new and used securities. For example, the stock markets trade equity securities daily, and most of the trading takes place among individual and institutional investors who own shares in publicly traded companies. Trading a share of Amazon, Facebook, or Nike stock has little impact and **no direct cash flow to the underlying firm**. However, the information provided by such transactions is valuable, as it is a costly and public real-time statement by investors of their perceptions of firm's value and a reflection of satisfaction and expectations.
 
 简单地说，**一级市场（primary market）**是交易“新”证券的市场，**二级市场（secondary market）**是交易“旧”证券的市场。可以把一级市场类比为新车的销售，把二级市场类比为二手车的销售。实际上，许多交易场所同时交易新证券和旧证券。例如，股票市场每天交易权益证券，其中大部分交易发生在持有上市公司股份的个人投资者与机构投资者之间。买卖一股 Amazon、Facebook 或 Nike 的股票，对公司本身几乎没有影响，**也不会给标的公司带来直接的现金流（no direct cash flow to the underlying firm）**。然而，这类交易提供的信息很有价值：它是投资者以真实代价、公开且实时地表达他们对公司价值的看法，也是满意度与预期的反映。
 
@@ -236,11 +242,13 @@ SEC 的规则还要求公司在召开选举董事会成员的年度股东大会�
 **Item 7「管理层对财务状况与经营成果的讨论与分析」**给出公司对过去财年经营业绩的看法。本部分简称为 **MD&A**，它让公司管理层用自己的话讲述自己的故事（tell its story in its own words）。
 
 > The MD&A presents:
+>
 > - The company's operations and financial results, including information about the company's **liquidity** and **capital resources** and any known trends or uncertainties that could materially affect the company's results. This section may also discuss management's views of key business risks and what it is doing to address them.
 > - Material changes in the company's results compared to the prior period, as well as **off-balance sheet arrangements** and the company's contractual obligations.
 > - **Critical accounting judgments**, such as estimates and assumptions. These accounting judgments — and any changes from previous years — can have a significant impact on the numbers in the financial statements, such as assets, costs, and net income.
 
 MD&A 呈现以下内容：
+
 - 公司的经营与财务业绩，包括公司的**流动性（liquidity）**与**资本资源（capital resources）**，以及任何可能对公司业绩产生重大影响的已知趋势或不确定性。本部分还可能讨论管理层对关键经营风险的看法，以及公司正在采取的应对措施。
 - 公司业绩与上一期间相比的重大变化，以及**表外安排（off-balance sheet arrangements）**和公司的合同义务。
 - **关键会计判断（critical accounting judgments）**，例如估计与假设。这些会计判断——以及与往年相比的任何变化——都可能对财务报表中的数字产生重大影响，例如资产、成本和净利润。
@@ -269,36 +277,36 @@ MD&A 呈现以下内容：
 
 # 术语表 Glossary（Day 001 必会）
 
-| 英文 | 中文 | 一句话理解 |
-|---|---|---|
-| finance | 金融 | 研究资金的管理、流动与筹集 |
-| uses and sources of cash | 现金的用途与来源 | 钱用到哪、从哪来 |
-| risk-reward / risk-return trade-off | 风险—回报权衡 | 想要更高回报，就要接受更高风险 |
-| stakeholder | 利益相关者 | 与企业利益相关的人，不止股东 |
-| shareholder wealth | 股东财富 | 公司金融追求最大化的目标 |
-| working capital management (WCM) | 营运资本管理 | 管短期资产与短期负债 |
-| capital budgeting | 资本预算 | 决定买哪些长期资产/投哪些项目 |
-| capital structure | 资本结构 | 长期债务与权益的比例组合 |
-| balance sheet | 资产负债表 | 某时点的资产、负债、权益 |
-| cash flow | 现金流 | 现金的实际流入流出 |
-| security / securities | 证券 | 股票、债券等金融凭证的总称 |
-| equity | 权益 / 股权 | 所有者对公司的剩余索取权 |
-| debt | 债务 | 需按约定偿还的借款 |
-| financing | 融资 | 筹集资金的行为 |
-| primary market | 一级市场 | 新证券发行，钱进入发行人 |
-| secondary market | 二级市场 | 已发行证券转手，钱不进入发行人 |
-| IPO (initial public offering) | 首次公开募股 | 公司第一次公开发行股票 |
-| SEO (seasoned equity offering) | 增发 | 已上市公司再次发行新股 |
-| underwriter | 承销商 | 协助发行证券的投行角色 |
-| expected return | 预期回报 | 预期能获得的平均回报 |
-| risk averse | 风险厌恶 | 承担更多风险要求更高回报补偿 |
-| default risk | 违约风险 | 发行人付不出钱的可能性 |
-| systematic / unsystematic risk | 系统性 / 非系统性风险 | 不能 / 能被分散化消除的风险 |
-| beta | 贝塔 | 衡量系统性风险的统计指标 |
-| Form 10-K | 10-K 年报 | 美国上市公司向 SEC 报送的年度报告 |
-| MD&A | 管理层讨论与分析 | Item 7，管理层用自己的话解释业绩 |
-| GAAP | 公认会计原则 | 美国财务报表的编制准则 |
-| liquidity | 流动性 | 资产变现或偿付短期义务的能力 |
+| 英文                                | 中文                  | 一句话理解                        |
+| ----------------------------------- | --------------------- | --------------------------------- |
+| finance                             | 金融                  | 研究资金的管理、流动与筹集        |
+| uses and sources of cash            | 现金的用途与来源      | 钱用到哪、从哪来                  |
+| risk-reward / risk-return trade-off | 风险—回报权衡        | 想要更高回报，就要接受更高风险    |
+| stakeholder                         | 利益相关者            | 与企业利益相关的人，不止股东      |
+| shareholder wealth                  | 股东财富              | 公司金融追求最大化的目标          |
+| working capital management (WCM)    | 营运资本管理          | 管短期资产与短期负债              |
+| capital budgeting                   | 资本预算              | 决定买哪些长期资产/投哪些项目     |
+| capital structure                   | 资本结构              | 长期债务与权益的比例组合          |
+| balance sheet                       | 资产负债表            | 某时点的资产、负债、权益          |
+| cash flow                           | 现金流                | 现金的实际流入流出                |
+| security / securities               | 证券                  | 股票、债券等金融凭证的总称        |
+| equity                              | 权益 / 股权           | 所有者对公司的剩余索取权          |
+| debt                                | 债务                  | 需按约定偿还的借款                |
+| financing                           | 融资                  | 筹集资金的行为                    |
+| primary market                      | 一级市场              | 新证券发行，钱进入发行人          |
+| secondary market                    | 二级市场              | 已发行证券转手，钱不进入发行人    |
+| IPO (initial public offering)       | 首次公开募股          | 公司第一次公开发行股票            |
+| SEO (seasoned equity offering)      | 增发                  | 已上市公司再次发行新股            |
+| underwriter                         | 承销商                | 协助发行证券的投行角色            |
+| expected return                     | 预期回报              | 预期能获得的平均回报              |
+| risk averse                         | 风险厌恶              | 承担更多风险要求更高回报补偿      |
+| default risk                        | 违约风险              | 发行人付不出钱的可能性            |
+| systematic / unsystematic risk      | 系统性 / 非系统性风险 | 不能 / 能被分散化消除的风险       |
+| beta                                | 贝塔                  | 衡量系统性风险的统计指标          |
+| Form 10-K                           | 10-K 年报             | 美国上市公司向 SEC 报送的年度报告 |
+| MD&A                                | 管理层讨论与分析      | Item 7，管理层用自己的话解释业绩  |
+| GAAP                                | 公认会计原则          | 美国财务报表的编制准则            |
+| liquidity                           | 流动性                | 资产变现或偿付短期义务的能力      |
 
 ---
 
