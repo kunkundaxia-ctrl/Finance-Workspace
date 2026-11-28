@@ -15,7 +15,7 @@
 - [ ] 教材（35分钟）：阅读 [OpenStax 1.1 What Is Finance?](https://openstax.org/books/principles-finance/pages/1-1-what-is-finance) 与 [1.5 Markets and Participants](https://openstax.org/books/principles-finance/pages/1-5-markets-and-participants) 中一级、二级市场段落；理解公司金融、投资、市场与机构。📖 [中英文对照：Day 001](../06_Resources/Bilingual_Reading/Week_01/Day001_Bilingual_Reading.md)（Part 1、Part 2）
 - [ ] 真实资料（25分钟）：阅读 [SEC 如何阅读10-K](https://www.sec.gov/answers/reada10k.htm) 的 Item 1、1A、7、8 介绍；打开 [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)，定位封面、目录、上述四项，记录交易代码、上市交易所、财年截止日。📖 [中英文对照：Day 001](../06_Resources/Bilingual_Reading/Week_01/Day001_Bilingual_Reading.md)（Part 3）
 - [ ] 笔记（20分钟）：`02_Notes/Finance/001_Financial_Markets.md`。用自己的话画企业—投资者—金融市场资金流向图，标注一级/二级市场；解释 equity、debt、financing、primary market、secondary market、10-K。
-- [ ] 练习（30分钟）：保存 `03_Practice/Finance/001_Exercises.md`。Q1：公司新发100万股，每股20元（忽略费用），募集多少？投资者之间转让其中1万股，每股25元，公司是否获得该笔资金？解释。Q2：企业建设算力中心，股权融资和债务融资各有什么基本权利义务差异？Q3：年报哪个部分用于查商业模式、风险及财务报表？附原文位置。
+- [x] 练习（30分钟）：保存 `03_Practice/Finance/001_Exercises.md`。Q1：公司新发100万股，每股20元（忽略费用），募集多少？投资者之间转让其中1万股，每股25元，公司是否获得该笔资金？解释。Q2：企业建设算力中心，股权融资和债务融资各有什么基本权利义务差异？Q3：年报哪个部分用于查商业模式、风险及财务报表？附原文位置。
 - [ ] 复盘（10分钟）：闭卷解释上述问题，填实际学习日志；检查并提交个人笔记及练习。
 
 ## Day 002｜股票、股价、市值（120分钟）
