@@ -5,26 +5,27 @@
 - 标准预算780分钟（13小时）。Day 001–007 按顺序执行；不绑定日历日期，出差可顺延。
 - 唯一打勾位置：本文件。完成一项把 `[ ]` 改成 `[x]`，无中间状态。阅读任务须能复述，练习须独立写出过程。所有成绩真实填写。
 - 主教材：OpenStax *Principles of Finance* 第一版（在线免费）。英文阅读可使用翻译，保留专业术语。视频非必修；看不懂再补，不必重复学习。
+- 中英文对照阅读：已备好的对照版汇总在 [Bilingual_Reading 索引](../06_Resources/Bilingual_Reading/README.md)，并已链到下面各 Day 的阅读任务行，点击「📖 中英文对照」即可跳转到对应文件（英文原文与中文译文并列）。Day 004 起的对照版做好后，会补链到对应任务行。
 - 每天笔记记定义、经济含义、公式/条件、案例证据、疑问与来源。不要复制教材。练习写过程、单位及结论，先作答再找 ChatGPT 批改；日志使用 `04_Journal/Daily/YYYY-MM-DD.md`，实际日期命名。
 
 ## Day 001｜金融、融资与上市公司（120分钟）
 **研究问题：企业为什么融资？买股票的钱一定进入公司吗？**
-- [ ] 教材（35分钟）：阅读 [OpenStax 1.1 What Is Finance?](https://openstax.org/books/principles-finance/pages/1-1-what-is-finance) 与 [1.5 Markets and Participants](https://openstax.org/books/principles-finance/pages/1-5-markets-and-participants) 中一级、二级市场段落；理解公司金融、投资、市场与机构。
-- [ ] 真实资料（25分钟）：阅读 [SEC 如何阅读10-K](https://www.sec.gov/answers/reada10k.htm) 的 Item 1、1A、7、8 介绍；打开 [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)，定位封面、目录、上述四项，记录交易代码、上市交易所、财年截止日。
+- [ ] 教材（35分钟）：阅读 [OpenStax 1.1 What Is Finance?](https://openstax.org/books/principles-finance/pages/1-1-what-is-finance) 与 [1.5 Markets and Participants](https://openstax.org/books/principles-finance/pages/1-5-markets-and-participants) 中一级、二级市场段落；理解公司金融、投资、市场与机构。📖 [中英文对照：Day 001](../06_Resources/Bilingual_Reading/Week_01/Day001_Bilingual_Reading.md)（Part 1、Part 2）
+- [ ] 真实资料（25分钟）：阅读 [SEC 如何阅读10-K](https://www.sec.gov/answers/reada10k.htm) 的 Item 1、1A、7、8 介绍；打开 [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)，定位封面、目录、上述四项，记录交易代码、上市交易所、财年截止日。📖 [中英文对照：Day 001](../06_Resources/Bilingual_Reading/Week_01/Day001_Bilingual_Reading.md)（Part 3）
 - [ ] 笔记（20分钟）：`02_Notes/Finance/001_Financial_Markets.md`。用自己的话画企业—投资者—金融市场资金流向图，标注一级/二级市场；解释 equity、debt、financing、primary market、secondary market、10-K。
 - [ ] 练习（30分钟）：保存 `03_Practice/Finance/001_Exercises.md`。Q1：公司新发100万股，每股20元（忽略费用），募集多少？投资者之间转让其中1万股，每股25元，公司是否获得该笔资金？解释。Q2：企业建设算力中心，股权融资和债务融资各有什么基本权利义务差异？Q3：年报哪个部分用于查商业模式、风险及财务报表？附原文位置。
 - [ ] 复盘（10分钟）：闭卷解释上述问题，填实际学习日志；检查并提交个人笔记及练习。
 
 ## Day 002｜股票、股价、市值（120分钟）
-- [ ] 教材（30分钟）：[Investor.gov 股票](https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks)、[市值](https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization)、[OpenStax 2.1 Business Structures](https://openstax.org/books/principles-finance/pages/2-1-business-structures) 的 corporation 段落。
-- [ ] 资料（25分钟）：[NVIDIA 10-K 封面](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) 找普通股类别与披露在外股数及对应日期；区分在外股数与 EPS 加权平均股数（暂不必会算 EPS）。
+- [ ] 教材（30分钟）：[Investor.gov 股票](https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks)、[市值](https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization)、[OpenStax 2.1 Business Structures](https://openstax.org/books/principles-finance/pages/2-1-business-structures) 的 corporation 段落。📖 [中英文对照：Day 002](../06_Resources/Bilingual_Reading/Week_01/Day002_Bilingual_Reading.md)（Part 1–3）
+- [ ] 资料（25分钟）：[NVIDIA 10-K 封面](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) 找普通股类别与披露在外股数及对应日期；区分在外股数与 EPS 加权平均股数（暂不必会算 EPS）。📖 [中英文对照：Day 002](../06_Resources/Bilingual_Reading/Week_01/Day002_Bilingual_Reading.md)（Part 4 定位指引）
 - [ ] 笔记（20分钟）：`02_Notes/Finance/002_Stocks_and_Market_Cap.md`。股票所有权、市值公式、股价与市值区别、股权稀释。
 - [ ] 练习（35分钟）：`03_Practice/Finance/002_Exercises.md`。Q1：假设 A 公司股价20美元、在外股数10亿，B 公司股价100美元、在外股数1亿，计算市值并比较。Q2：A 按1拆2分拆，其他条件不变，计算理论股价、股数和市值。Q3：市值是否等于企业现金余额或营业收入？说明。
 - [ ] 复盘（10分钟）：闭卷重算、记录疑问和实际用时，提交文件。
 
 ## Day 003｜商业模式、客户和价值链（120分钟）
-- [ ] 理论（25分钟）：重读 [SEC 10-K 指南 Item 1](https://www.sec.gov/answers/reada10k.htm)，从产品/服务、客户、供应商、竞争及监管构建分析框架。
-- [ ] 资料（45分钟）：[NVIDIA 10-K Item 1 Business](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)，重点看公司概况、产品平台、制造/供应链、竞争与客户相关段落；不逐字读全文。
+- [ ] 理论（25分钟）：重读 [SEC 10-K 指南 Item 1](https://www.sec.gov/answers/reada10k.htm)，从产品/服务、客户、供应商、竞争及监管构建分析框架。📖 [中英文对照：Day 003](../06_Resources/Bilingual_Reading/Week_01/Day003_Bilingual_Reading.md)（Part 0 分析框架）
+- [ ] 资料（45分钟）：[NVIDIA 10-K Item 1 Business](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)，重点看公司概况、产品平台、制造/供应链、竞争与客户相关段落；不逐字读全文。📖 [中英文对照：Day 003](../06_Resources/Bilingual_Reading/Week_01/Day003_Bilingual_Reading.md)（Item 1 精选段落对照）
 - [ ] 笔记（20分钟）：`02_Notes/Finance/003_Business_Model.md`，区分商业模式、产品、客户和价值链；写一张价值链图并注明哪些是自己推论。
 - [ ] 练习（20分钟）：`03_Practice/Finance/003_Exercises.md`。用200字解释英伟达如何为客户创造价值、如何获得收入，列两个潜在商业风险，每条引用对应原文；提出一个待验证假设。
 - [ ] 复盘（10分钟）：记录实际时间、疑问，提交。
